@@ -1,0 +1,5 @@
+python-dotenv
+numpy
+pyaudio
+openai>=1.35.0
+colorama>=0.4
